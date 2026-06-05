@@ -1,0 +1,27 @@
+Project Name:		
+Criminal Detention Portal	
+
+Description:
+This project is aimed at developing a Criminal Detention Portal that is a collection of registers and reports for the effective management of prisons. Besides this police and government officials can see crime/criminals reports for their purpose
+
+Functional Requirements:	
+1.  Case register: The details of the prisoner and his/her crime details should be captured. The list of articles surrendered by prisoner during nominal roll are to be recorded.
+2.  Automated release diary generator: This report should be display the list of prisoners to be released on a day, in the week, or any given duration of time. 
+3.  Duty register: Who was where, why and when.
+4.  Interview requests: All interview requests by the relatives of the prisoners need to be recorded and tracked. 
+5. In-out register: An in-out register will track all prisoners and others who move in and out for various reasons. This should include provisions for recording the prisoners sent to courts for hearing.
+6. Adminstrator will take care of the entire system.
+7. Reports should be generated on prisoner release day-wise/monthly-wise."	
+
+Modules:
+a) Login and Registration
+b) Prisoner Details 
+    i. personal details
+    ii. Crime details
+c) Release Generator
+d) In-Out register
+e)  Reports on Prisoner Release 
+     Day-Wise/Monthly-wise
+
+Technologies:
+Spring-Boot/SpringMVC,MySQL/ReactJS with SpringDATAJPA/Hibernate

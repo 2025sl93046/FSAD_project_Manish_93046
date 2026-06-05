@@ -1,0 +1,9 @@
+# Maven
+criminal-detention-portal/target/
+
+# Node
+detention-portal-ui/node_modules/
+detention-portal-ui/dist/
+
+# OS
+.DS_Store

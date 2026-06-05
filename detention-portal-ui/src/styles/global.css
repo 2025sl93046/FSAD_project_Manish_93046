@@ -1,0 +1,501 @@
+@import url('https://fonts.googleapis.com/css2?family=Arial&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Verdana, "Times New Roman", sans-serif;
+  background-color: #e8e0d0;
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(255,165,0,0.03) 10px,
+    rgba(255,165,0,0.03) 20px
+  );
+  color: #000080;
+  font-size: 13px;
+}
+
+/* ===================== MARQUEE HEADER ===================== */
+.govt-marquee {
+  background: #ff6600;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  border-bottom: 2px solid #cc4400;
+}
+.govt-marquee span {
+  display: inline-block;
+  animation: marquee 18s linear infinite;
+}
+@keyframes marquee {
+  0%   { transform: translateX(100vw); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ===================== TOP HEADER BAR ===================== */
+.top-header {
+  background: linear-gradient(180deg, #ffffff 0%, #f0f0e0 40%, #d4c89a 100%);
+  border-bottom: 3px solid #ff6600;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.top-header .ashoka-wheel {
+  font-size: 42px;
+  line-height: 1;
+  filter: sepia(1) hue-rotate(200deg);
+}
+.top-header-text { flex: 1; }
+.top-header-text h1 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #800000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: "Times New Roman", serif;
+  text-shadow: 1px 1px 0 #ffcc88;
+}
+.top-header-text p {
+  font-size: 11px;
+  color: #555500;
+  font-style: italic;
+}
+.top-header-logos {
+  text-align: right;
+  font-size: 10px;
+  color: #800000;
+  font-weight: bold;
+  line-height: 1.6;
+  border-left: 2px solid #ff6600;
+  padding-left: 10px;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+  background: linear-gradient(180deg, #003399 0%, #000066 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  height: 32px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 3px solid #ff9900;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+.navbar-brand {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: #ffff00;
+  text-transform: uppercase;
+}
+.navbar-right { display: flex; align-items: center; gap: 10px; }
+.navbar-user {
+  font-size: 11px;
+  color: #aaccff;
+  background: #000033;
+  padding: 2px 8px;
+  border: 1px solid #3366cc;
+}
+
+/* ===================== LAYOUT ===================== */
+.site-wrapper {
+  display: flex;
+  min-height: calc(100vh - 120px);
+}
+
+/* ===================== SIDEBAR ===================== */
+.sidebar {
+  width: 190px;
+  min-width: 190px;
+  background: linear-gradient(180deg, #ffffcc 0%, #ffeeaa 100%);
+  border-right: 2px solid #cc6600;
+  padding: 0;
+  flex-shrink: 0;
+}
+.sidebar-heading {
+  background: #cc0000;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #880000;
+}
+.sidebar ul { list-style: none; padding: 4px 0; }
+.sidebar ul li {
+  border-bottom: 1px dotted #cc9900;
+}
+.sidebar ul li a {
+  display: block;
+  padding: 6px 10px;
+  color: #000080;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+  background: transparent;
+  transition: none;
+}
+.sidebar ul li a::before { content: "» "; color: #cc0000; }
+.sidebar ul li a:hover {
+  background: #003399;
+  color: #ffff00;
+  text-decoration: underline;
+}
+.sidebar ul li a.active {
+  background: #003399;
+  color: #ffff00;
+}
+.sidebar-notice {
+  background: #fff3cd;
+  border: 1px solid #cc9900;
+  margin: 8px 6px;
+  padding: 6px;
+  font-size: 10px;
+  color: #555500;
+  line-height: 1.5;
+}
+
+/* ===================== MAIN CONTENT ===================== */
+.main-content {
+  flex: 1;
+  padding: 12px;
+  background: #fafaf0;
+  min-height: calc(100vh - 120px);
+}
+
+/* ===================== CARDS / PANELS ===================== */
+.card {
+  background: #fffff0;
+  border: 1px solid #cc9900;
+  border-top: 3px solid #cc0000;
+  padding: 12px;
+  margin-bottom: 14px;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+}
+.page-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: #800000;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #ff6600;
+  text-transform: uppercase;
+  font-family: "Times New Roman", serif;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #fff8e1, transparent);
+  padding: 6px 10px;
+}
+
+/* ===================== FORMS ===================== */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+.form-group { display: flex; flex-direction: column; gap: 3px; }
+.form-group label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #000080;
+  text-transform: uppercase;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 4px 6px;
+  border: 1px solid #999966;
+  border-top-color: #666633;
+  border-left-color: #666633;
+  font-size: 12px;
+  background: #fffff0;
+  color: #000;
+  outline: none;
+  font-family: Arial, sans-serif;
+  border-radius: 0;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #cc0000;
+  background: #ffffc0;
+}
+.form-actions { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* ===================== BUTTONS ===================== */
+.btn {
+  padding: 5px 14px;
+  border: 2px outset #aaaaaa;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.btn:hover { border-style: inset; }
+.btn:active { border-style: inset; }
+.btn-primary   { background: #003399; color: #ffff00; border-color: #0055cc; }
+.btn-success   { background: #006600; color: #ffffff; border-color: #004400; }
+.btn-danger    { background: #cc0000; color: #ffffff; border-color: #880000; }
+.btn-warning   { background: #ff9900; color: #000000; border-color: #cc6600; }
+.btn-secondary { background: #999999; color: #ffffff; border-color: #666666; }
+.btn-info      { background: #006699; color: #ffffff; border-color: #004466; }
+.btn-sm { padding: 3px 8px; font-size: 11px; }
+
+/* ===================== TABLES ===================== */
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  border: 1px solid #cc9900;
+}
+th {
+  background: linear-gradient(180deg, #003399, #000066);
+  color: #ffff00;
+  padding: 6px 8px;
+  text-align: left;
+  border: 1px solid #000033;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+td {
+  padding: 5px 8px;
+  border: 1px solid #cccc99;
+  vertical-align: top;
+}
+tr:nth-child(even) td { background: #fffff0; }
+tr:nth-child(odd) td  { background: #fffde0; }
+tr:hover td { background: #ffeeaa !important; }
+.table-actions { display: flex; gap: 4px; flex-wrap: wrap; }
+
+/* ===================== BADGES ===================== */
+.badge {
+  display: inline-block;
+  padding: 1px 6px;
+  font-size: 10px;
+  font-weight: bold;
+  border: 1px solid;
+  text-transform: uppercase;
+  border-radius: 0;
+}
+.badge-active    { background: #ccffcc; color: #006600; border-color: #009900; }
+.badge-released  { background: #cce5ff; color: #003399; border-color: #0055cc; }
+.badge-pending   { background: #ffffaa; color: #886600; border-color: #cc9900; }
+.badge-approved  { background: #ccffcc; color: #006600; border-color: #009900; }
+.badge-rejected  { background: #ffcccc; color: #880000; border-color: #cc0000; }
+.badge-completed { background: #ccffff; color: #006666; border-color: #009999; }
+.badge-in        { background: #ccffcc; color: #006600; border-color: #009900; }
+.badge-out       { background: #ffcccc; color: #880000; border-color: #cc0000; }
+.badge-court     { background: #ffccff; color: #660066; border-color: #990099; }
+
+/* ===================== ALERTS ===================== */
+.alert {
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border: 1px solid;
+}
+.alert-error   { background: #ffcccc; color: #880000; border-color: #cc0000; }
+.alert-success { background: #ccffcc; color: #006600; border-color: #009900; }
+
+/* ===================== LOGIN PAGE ===================== */
+.login-page {
+  min-height: 100vh;
+  background-color: #ccddff;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 30px, rgba(0,0,100,0.05) 30px, rgba(0,0,100,0.05) 31px),
+    repeating-linear-gradient(90deg, transparent, transparent 30px, rgba(0,0,100,0.05) 30px, rgba(0,0,100,0.05) 31px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.login-card {
+  background: #fffff0;
+  border: 2px solid #003399;
+  border-top: 6px solid #cc0000;
+  padding: 24px 28px;
+  width: 400px;
+  box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+}
+.login-govt-header {
+  text-align: center;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ff6600;
+}
+.login-govt-header .ashoka { font-size: 40px; display: block; }
+.login-govt-header h2 {
+  font-size: 14px;
+  color: #800000;
+  text-transform: uppercase;
+  font-family: "Times New Roman", serif;
+  font-weight: bold;
+  margin-top: 4px;
+}
+.login-govt-header p {
+  font-size: 10px;
+  color: #555500;
+  font-style: italic;
+}
+.login-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #000080;
+  text-align: center;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  border: 1px solid #cc9900;
+  background: #fffacc;
+  padding: 4px;
+}
+.login-subtitle {
+  font-size: 10px;
+  color: #cc0000;
+  text-align: center;
+  margin-bottom: 14px;
+  font-style: italic;
+}
+.login-notice {
+  background: #fff3cd;
+  border: 1px solid #cc9900;
+  padding: 6px 8px;
+  font-size: 10px;
+  color: #664400;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+/* ===================== TABS ===================== */
+.tabs {
+  display: flex;
+  gap: 2px;
+  border-bottom: 2px solid #cc0000;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  background: #ddddcc;
+  border: 1px solid #999966;
+  border-bottom: none;
+  padding: 5px 14px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: bold;
+  color: #000080;
+  text-transform: uppercase;
+  border-radius: 0;
+}
+.tab-btn:hover { background: #ffeeaa; }
+.tab-btn.active {
+  background: #fffff0;
+  color: #cc0000;
+  border-color: #cc0000;
+  border-bottom-color: #fffff0;
+  position: relative;
+  top: 1px;
+}
+
+/* ===================== FILTER BAR ===================== */
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  background: #fffacc;
+  border: 1px solid #cc9900;
+  padding: 8px 10px;
+}
+.filter-bar .form-group { margin: 0; }
+
+/* ===================== DASHBOARD STATS ===================== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.stat-card {
+  background: linear-gradient(180deg, #fffff0, #fffde0);
+  border: 1px solid #cc9900;
+  border-top: 4px solid #cc0000;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+.stat-card.green  { border-top-color: #006600; }
+.stat-card.red    { border-top-color: #cc0000; }
+.stat-card.blue   { border-top-color: #003399; }
+.stat-card.orange { border-top-color: #cc6600; }
+.stat-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000080;
+  font-family: "Times New Roman", serif;
+}
+.stat-label {
+  font-size: 10px;
+  color: #555500;
+  margin-top: 3px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* ===================== FOOTER ===================== */
+.govt-footer {
+  background: linear-gradient(180deg, #003399, #000066);
+  color: #aaccff;
+  text-align: center;
+  padding: 8px;
+  font-size: 10px;
+  border-top: 3px solid #ff9900;
+  line-height: 1.8;
+}
+.govt-footer a { color: #ffff99; text-decoration: underline; }
+
+/* ===================== MODAL ===================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+.modal-box {
+  background: #fffff0;
+  border: 2px solid #003399;
+  border-top: 4px solid #cc0000;
+  width: 400px;
+  padding: 16px;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.4);
+}
+.modal-title {
+  font-size: 13px;
+  font-weight: bold;
+  color: #800000;
+  text-transform: uppercase;
+  border-bottom: 1px solid #cc9900;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
