@@ -169,6 +169,6 @@ curl -X POST http://localhost:8080/api/auth/login \
 ## Notes
 
 - Hibernate `ddl-auto=update` — tables are auto-created on first run.
-- JWT tokens expire after 24 hours.
+- JWT tokens expire after half hour.
 - CORS is configured to allow requests from `http://localhost:5173`.
 - The frontend uses the Vite proxy so no CORS issues during development.

@@ -16,8 +16,15 @@ export default function Login() {
     try {
       await login(form.username, form.password);
       navigate('/dashboard');
-    } catch {
-      setError('Invalid User ID or Password. Please try again. If problem persists contact your system administrator.');
+    } catch (err) {
+      const status = err.response?.status;
+      if (status === 401) {
+        setError('Wrong credentials. Please check your username and password.');
+      } else if (status === 403) {
+        setError('Access denied. You are not authorized to login.');
+      } else {
+        setError('Server error. Please try again later.');
+      }
     } finally {
       setLoading(false);
     }
@@ -35,7 +42,7 @@ export default function Login() {
           </div>
 
           <div className="login-title">🔐 Authorised User Login</div>
-          <div className="login-subtitle">* All fields are mandatory. Use CAPITAL LETTERS for User ID.</div>
+       
 
           {error && <div className="alert alert-error">⛔ {error}</div>}
 

@@ -22,7 +22,7 @@ export default function Sidebar() {
             <li><NavLink to="/inout">In-Out Register</NavLink></li>
           </>
         )}
-        <li><NavLink to="/reports">Reports / MIS</NavLink></li>
+        <li><NavLink to="/reports">Reports</NavLink></li>
         {isAdmin && <li><NavLink to="/register-user">User Management</NavLink></li>}
       </ul>
       <div className="sidebar-notice">
